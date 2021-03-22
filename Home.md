@@ -4,7 +4,7 @@ To determine the electric field of a given shape the equation used is:
 
 [E]
 
-Where [bar_E] is the electric field at a given point, [q_i],[r_i] and [r_i_hat] are the charge, distance from point of measure and [q_i] and the unit vector of that distance respectively. 
+Where [bar_E] is the electric field at a given point, [q_i], [r_i] and [r_i_hat] are the charge, distance from point of measure and [q_i] and the unit vector of that distance respectively. 
 
 
 [q_i]:https://chart.apis.google.com/chart?cht=tx&chl=q_i
